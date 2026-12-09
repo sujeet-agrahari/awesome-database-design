@@ -327,6 +327,7 @@ Over time, this collection has grown to include bookmarks, posts, courses, and l
 - [QuickDBD](https://www.quickdatabasediagrams.com/) - Quick database diagrams
 - [Schema3D](https://github.com/shane-jacobeen/schema3d) - Open-source 3D browser schema visualizer
 - [mcdview](https://mcdview.dev) - Generate shareable HTML ER diagrams from SQL or ORM schemas
+- [AIDrawTool](https://aidrawtool.com/er-diagram-generator) - Browser-based Crow's Foot & Chen ER diagram generator with local MySQL DDL parsing
 
 ### Migration Tools
 
