@@ -211,6 +211,7 @@ Over time, this collection has grown to include bookmarks, posts, courses, and l
 - [SQL Tutorial - W3Schools](https://www.w3schools.com/sql/) - Beginner-friendly tutorial
 - [Mode SQL Tutorial](https://mode.com/sql-tutorial/) - Analytics-focused SQL
 - [PostgreSQL Tutorial](https://www.postgresqltutorial.com/) - PostgreSQL-specific
+-  [Xtraszone SQL Course](https://xtraszone.com/courses/sql/) - Portable SQL from SELECT to joins, grouping, transactions and indexes, then how Postgres, MySQL, SQLite and SQL Server differ
 
 ### Advanced SQL Concepts
 
