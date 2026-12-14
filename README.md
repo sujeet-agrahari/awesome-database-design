@@ -337,6 +337,7 @@ Over time, this collection has grown to include bookmarks, posts, courses, and l
 - [Sqitch](https://sqitch.org/) - Database change management
 - [Bytebase](https://www.bytebase.com/) - Database governance platform: UI-driven or GitOps workflow (versioned or declarative), SQL review, approval, and a full API
 - [SQL Migration Safety Checker](https://github.com/edilec/sql-migration-safety-checker) - Offline static review of SQL migration files under PostgreSQL 11+ assumptions; flags destructive statements, lock-heavy operations, and ordering risks.
+- [QuorumProof Database End of Life Dates](https://quorumproof.com/tools/database-end-of-support-dates/) - Free reference tracker and open JSON feed of 2026-2027 end-of-support dates for SQL Server, PostgreSQL, MySQL, Oracle, and MongoDB.
 
 ### Monitoring & Profiling
 
