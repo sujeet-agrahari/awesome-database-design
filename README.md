@@ -112,6 +112,7 @@ Over time, this collection has grown to include bookmarks, posts, courses, and l
 - [Primary Keys, Foreign Keys, and Relationships](https://www.essentialsql.com/what-is-the-difference-between-a-primary-key-and-a-foreign-key/) - Understanding keys
 - [Identifying vs Non-identifying Relationships](https://stackoverflow.com/questions/762937/whats-the-difference-between-identifying-and-non-identifying-relationships) - Key differences
 - [Composite Keys](https://www.geeksforgeeks.org/composite-key-in-sql/) - When and how to use them
+- [Testing a Composite Key in SQLite](https://gist.github.com/koni20/fbdbba70559d22ffad0855a30d3ab5b3) - A free four-row exercise on how the choice of key changes which records survive deduplication
 - [Natural vs Surrogate Keys](https://www.vertabelo.com/blog/natural-key-vs-surrogate-key/) - Choosing the right key type
 - [UUID vs Auto-increment](https://www.clever-cloud.com/blog/engineering/2015/05/20/why-auto-increment-is-a-terrible-idea/) - Primary key strategies
 
