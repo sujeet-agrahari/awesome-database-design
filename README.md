@@ -327,6 +327,7 @@ Over time, this collection has grown to include bookmarks, posts, courses, and l
 - [QuickDBD](https://www.quickdatabasediagrams.com/) - Quick database diagrams
 - [Schema3D](https://github.com/shane-jacobeen/schema3d) - Open-source 3D browser schema visualizer
 - [mcdview](https://mcdview.dev) - Generate shareable HTML ER diagrams from SQL or ORM schemas
+- [NoctHost Database Config Generator](https://nocthost.com/tools/database-config-generator) - Free browser-based configuration generator for tuning PostgreSQL, MySQL, and MariaDB server parameters by hardware profile and workload
 
 ### Migration Tools
 
