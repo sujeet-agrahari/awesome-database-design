@@ -337,7 +337,7 @@ Over time, this collection has grown to include bookmarks, posts, courses, and l
 - [Sqitch](https://sqitch.org/) - Database change management
 - [Bytebase](https://www.bytebase.com/) - Database governance platform: UI-driven or GitOps workflow (versioned or declarative), SQL review, approval, and a full API
 - [SQL Migration Safety Checker](https://github.com/edilec/sql-migration-safety-checker) - Offline static review of SQL migration files under PostgreSQL 11+ assumptions; flags destructive statements, lock-heavy operations, and ordering risks.
-- - [Keepstep](https://github.com/nazeeh111/Keepstep) - Replays SQLite schema migrations on a copy of your database to verify row counts, foreign keys, triggers, views, and queries before touching production.
+- [Keepstep](https://github.com/nazeeh111/SchemaRehearsal) - Runs a declared SQLite workload on independent before-and-after copies of a database and reports changed values, types, and outcomes without touching the source file.
 
 ### Monitoring & Profiling
 
