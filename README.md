@@ -337,6 +337,7 @@ Over time, this collection has grown to include bookmarks, posts, courses, and l
 - [Sqitch](https://sqitch.org/) - Database change management
 - [Bytebase](https://www.bytebase.com/) - Database governance platform: UI-driven or GitOps workflow (versioned or declarative), SQL review, approval, and a full API
 - [SQL Migration Safety Checker](https://github.com/edilec/sql-migration-safety-checker) - Offline static review of SQL migration files under PostgreSQL 11+ assumptions; flags destructive statements, lock-heavy operations, and ordering risks.
+- [postgres-optimizer-mcp](https://github.com/R7lab/postgres-optimizer-mcp) - Zero-dependency offline PostgreSQL DDL, `EXPLAIN JSON`, migration lock-mode, and `CREATE INDEX CONCURRENTLY` optimizer (MIT, Python stdlib, stdio/HTTP MCP server & Docker image).
 
 ### Monitoring & Profiling
 
