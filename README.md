@@ -346,6 +346,7 @@ Over time, this collection has grown to include bookmarks, posts, courses, and l
 - [New Relic Database Monitoring](https://newrelic.com/platform/database-monitoring) - Performance monitoring
 - [pg_stat_statements](https://www.postgresql.org/docs/current/pgstatstatements.html) - PostgreSQL query statistics
 - [Percona Monitoring and Management](https://www.percona.com/software/database-tools/percona-monitoring-and-management) - Open-source monitoring
+- [LogBrew](https://logbrew.co) - Performance monitoring, slow database query tracing, error tracking, and logs with a free tier and hosted MCP server
 
 ## Best Practices
 
