@@ -327,6 +327,7 @@ Over time, this collection has grown to include bookmarks, posts, courses, and l
 - [QuickDBD](https://www.quickdatabasediagrams.com/) - Quick database diagrams
 - [Schema3D](https://github.com/shane-jacobeen/schema3d) - Open-source 3D browser schema visualizer
 - [mcdview](https://mcdview.dev) - Generate shareable HTML ER diagrams from SQL or ORM schemas
+- [NormalForm SQL to ERD Generator](https://www.normalform.io/tools/sql-to-erd-generator) - Free browser tool that renders SQL CREATE TABLE DDL as an interactive ERD and flags multi-child join fan-out traps and missing keys
 
 ### Migration Tools
 
